@@ -1,0 +1,12 @@
+#inspect{position:fixed;inset:0;z-index:20;cursor:grab;touch-action:none;user-select:none;pointer-events:auto}
+#inspect:active{cursor:grabbing}
+#inspect header,#inspect footer{position:absolute;left:3.3%;right:3.3%;display:flex;align-items:center;justify-content:space-between;gap:7px;pointer-events:none}
+#inspect header{top:4%;text-align:center}#inspect footer{bottom:4%}
+#inspect button{padding:11px 18px;border-radius:9px;background:rgba(14,22,30,.78);border:1px solid #e6edf22e;color:white;font-weight:750;font-size:14px;pointer-events:auto;cursor:pointer}
+#inspect button:hover,#inspect .lit{background:#ffb335;color:#16212a}
+#inspect #prevModel,#inspect #nextModel{position:absolute;top:48%;font-size:31px;line-height:1;padding:8px 14px 12px;border-radius:50px}
+#inspect #prevModel{left:2.2%}#inspect #nextModel{right:2.2%}
+@media(max-width:650px){#inspect #prevModel,#inspect #nextModel{top:21%;padding:4px 13px 10px}}
+#inspect small,#inspect strong{display:block;color:white;line-height:1.3}#inspect small{text-transform:uppercase;font-size:10px;letter-spacing:.18em;color:#ffbb45}
+#inspect strong{font-size:21px}#inspect footer div{display:flex;gap:5px}
+@media(max-width:720px){#inspect button{font-size:11px;padding:9px 10px}#inspect strong{font-size:15px}#inspect footer{flex-wrap:wrap;justify-content:center}#inspect header{top:2%}#inspect footer{bottom:2%}}

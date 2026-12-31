@@ -1,0 +1,28 @@
+{
+  "name": "raah-delhi-grand-tour",
+  "version": "1.5.0",
+  "private": true,
+  "description": "RAAH, a 3D motorcycle tour from Delhi",
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "scripts": {
+    "build": "node work/roam/tour/make.cjs",
+    "start": "npm run build && node outputs/RideIndia/server.cjs",
+    "build:web": "npm run build && node work/roam/tour/online/export.cjs && node work/raah-online/build.cjs",
+    "build:mobile": "npm run build:web && node work/raah-app/mobile.cjs",
+    "build:android": "npm run build:web && node work/raah-app/build-android.cjs",
+    "test": "npm run build:web && node work/roam/tour/geo/verify-data.cjs && node work/raah-online/test.mjs && node tools/check.cjs",
+    "test:ride": "node work/roam/tour/make.cjs --gps-test && node work/roam/tour/geo/leh-check.cjs",
+    "test:crew": "npm run build:web && node work/roam/tour/adventure/crew.cjs",
+    "test:roads": "node work/roam/tour/make.cjs --gps-test && node work/roam/tour/geo/bench.cjs 8 --full-road"
+  },
+  "devDependencies": {
+    "@fontsource-variable/manrope": "6.0.0",
+    "@fontsource/barlow-condensed": "6.0.1",
+    "playwright-core": "1.66.1",
+    "qrcode-generator": "2.0.4",
+    "three": "0.160.1",
+    "meshoptimizer": "0.24.0"
+  }
+}

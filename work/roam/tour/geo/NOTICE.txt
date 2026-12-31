@@ -1,0 +1,16 @@
+RAAH • GPS rides 1.3.0
+
+Roads and route database © OpenStreetMap contributors
+https://www.openstreetmap.org/copyright
+Open Database License (ODbL) 1.0
+https://opendatacommons.org/licenses/odbl/1-0/
+Extract provided by Geofabrik, India 2026-12-29
+https://download.geofabrik.de/asia/india.html
+Manali pilot from OSM via Overpass. Import masks use the FOSSGIS Valhalla service. Final route generation uses the local Valhalla engine with motorcycle costing. No Google geometry or traced atlas lines are included.
+Get the machine-readable road database via GPS rides > Get route data in the browser. The road database is available under ODbL 1.0 independently of game code and artwork.
+
+Elevation produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved.
+Elevation produced using Copernicus WorldDEM-90 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved.
+https://registry.opendata.aws/copernicus-dem/
+https://dataspace.copernicus.eu/explore-data/data-collections/copernicus-contributing-missions/collections-description/COP-DEM
+The DEM is a surface model. Smoothed road heights and interpolated decks are game estimates, not surveyed elevations. Use current official sources for any actual ride.

@@ -1,0 +1,20 @@
+const fs=require('node:fs'), crypto=require('node:crypto');
+process.chdir(__dirname);
+const out='dist/client/';
+for(const dir of [out,'dist/server','dist/.openai'])fs.mkdirSync(dir,{recursive:true});
+let page=fs.readFileSync('game/index.html','utf8').replace(/src="\/([\w-]+)\.js"/g,(_,name)=>{
+ const js=fs.readFileSync('game/'+name+'.js','utf8');
+ new Function(js);
+ const hash=crypto.createHash('sha256').update(js).digest('hex').slice(0,10);
+ const asset=name+'-'+hash+'.js';
+ fs.writeFileSync(out+asset,js);
+ return 'src="/'+asset+'"';
+});
+page=require('./mobile/pack.cjs')(page,out);
+fs.writeFileSync(out+'index.html',page);
+const worker=fs.readFileSync('worker.mjs','utf8');
+const root="if(url.pathname==='/'||url.pathname==='/index.html')return new Response(request.method==='HEAD'?null:"+JSON.stringify(page)+",{headers:{'Content-Type':'text/html; charset=utf-8','Cache-Control':'no-cache'}});\n      ";
+fs.writeFileSync('dist/server/index.js',worker.replace('if(env.ASSETS)',()=>root+'if(env.ASSETS)'));
+if(fs.existsSync('.openai/hosting.json'))fs.copyFileSync('.openai/hosting.json','dist/.openai/hosting.json');
+fs.cpSync('drizzle','dist/drizzle',{recursive:true});
+console.log('RAAH web build complete');

@@ -1,0 +1,10 @@
+#frameGauge{position:fixed;z-index:19;right:3.4%;top:calc(4% + 67px);color:#88f8da;background:#08212aeb;border:1px solid #90e1d349;padding:5px 9px;font:800 12px/1.3 Body,Arial,sans-serif;font-variant-numeric:tabular-nums;letter-spacing:.6px;border-radius:8px;pointer-events:none}
+#frameGauge.busy{color:#ffcb70}
+.hzPick{display:grid;gap:8px}.hzHead,.hzOptions{display:flex;align-items:center;justify-content:space-between;gap:6px}
+.hzOptions button{flex:1;min-width:0}.hzPick .btn{min-height:35px;border-radius:9px;font:800 13px Body,Arial,sans-serif;padding:7px 10px;background:#233c47;color:#efefea;border:1px solid #48606b}
+.hzOptions .btn.on,.hzHead .btn.on{background:#7ce4cd;color:#0c262b;border-color:#7ce4cd}.hzPick small{color:#bbcdd2;font-size:12px;line-height:1.4}
+.hzPick+hr{margin:1px 0}
+@media(max-height:560px){.sheet:has(.hzPick){padding:14px 18px;gap:9px}.sheet:has(.hzPick) h2{font-size:25px}.sheet:has(.hzPick) .btn{min-height:32px;padding:6px 10px}.hzPick{gap:5px}#frameGauge{top:calc(4% + 48px);font-size:10px}}
+@media(max-width:600px){#frameGauge{top:auto;bottom:26%;right:5%;font-size:10px}}
+@supports not (height:100dvh){.sheet{max-height:90vh}}
+.sheet .btn.ghost.on{border-color:#7ce4cd;box-shadow:inset 0 0 0 1px #7ce4cd;color:#8cf8d9}.hzPick .btn{ -webkit-tap-highlight-color:transparent }

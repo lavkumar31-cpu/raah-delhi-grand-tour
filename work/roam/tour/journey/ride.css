@@ -1,0 +1,39 @@
+#modify,.travel button,#workshop .modSpecs button{pointer-events:auto;background:#e8b45b1c;color:#ffce86;border:1px solid #ffce865e;padding:7px 14px;font-weight:850;font-size:13px;border-radius:9px}
+#modify:disabled{opacity:.42}
+#garage.tuning #garPreview>.row{visibility:hidden}
+#garage.tuning #spec{opacity:.83}
+#garage #workshop{background:linear-gradient(157deg,#142d3cfa,#081824fa);border:1px solid #93b4c447;border-radius:20px;padding:clamp(12px,2vw,27px);gap:15px;box-shadow:0 20px 70px #0014}
+#workshop h3{display:block;font-size:clamp(24px,2.3vw,37px);margin-top:4px}
+#workshop .eyebrow,#workshop .shopBody>.row small{font-size:10px;letter-spacing:.15em}
+.shopBody{overflow:auto;flex:1;min-height:0}
+.samples{display:flex;gap:6px;margin:13px 0 19px}
+.samples button{background:var(--sw);border-radius:9px;height:38px;flex:1;padding:0;min-width:0;position:relative;border:1px solid #ffffff3d}
+.samples button.picked{box-shadow:inset 0 0 0 3px #fff,inset 0 0 0 5px #132633}
+.fitRow{display:flex;width:100%;gap:10px;align-items:center;background:#ffffff08;border:1px solid #ffffff17;border-radius:12px;padding:14px 12px;text-align:left;margin-bottom:8px;font-size:14px}
+.fitRow div{flex:1}.fitRow small{display:block;font-size:11px;color:#b3c5ce;margin-top:4px}.fitRow .tick{font-size:19px;color:#e7b978}.fitRow>span:last-child{font-size:12px}
+.fitRow.fitted{background:#5cdeba14;border-color:#5cdeba69}
+.fitRow.fitted .tick,.fitRow.fitted>span:last-child{color:#6ce6bd}
+.modSpecs{display:flex;align-items:center;font-size:12px;gap:14px;color:#bcd1d8}.modSpecs b{color:white}.modSpecs button{margin-left:auto}
+.travel,.alerts{position:absolute;z-index:3;left:3%;font-weight:800;display:flex;align-items:center;gap:10px;font-size:12px}
+.travel{top:calc(4% + 122px);border-radius:12px;background:#0b1c28de;padding:7px 11px;color:#fafafa}
+.alerts{left:50%;top:38%;transform:translate(-50%,-50%);flex-direction:column;pointer-events:none;max-width:92%;white-space:nowrap}
+.limit{border:3px solid #ee423c;border-radius:50%;background:#fff;color:#101c27;width:32px;height:32px;display:grid;place-items:center;font-size:14px}
+.speeding{background:#ffdbc6;color:#b1190e}
+.s0{color:#ff8e7a}.s1{color:#ffc15d}.s2{color:#60e1a6}
+.fine,.paid{padding:11px 20px;background:#561e1df2;color:#ffcab8;border:1px solid #ff9c87a1;border-radius:11px;font-size:16px}
+.paid{background:#092e26f5;border-color:#75e6bd;color:#97fad7}
+.alerts:empty,.travel:empty{display:none}
+.local .travel{top:auto;bottom:3%;padding:4px 6px;font-size:10px;gap:5px}.local .limit{width:25px;height:25px;font-size:11px}.local .travel button{font-size:10px;padding:6px}
+.local .travel>span:not(:last-child){display:none}
+@media(max-width:1100px){.travel{top:calc(4% + 164px);font-size:11px}.fitRow{font-size:12px;padding:10px 8px}}
+@media(max-width:690px) and (orientation:portrait){
+ #garage #workshop{top:43%;gap:7px;bottom:1vh}#workshop .eyebrow,#garage.tuning #spec{display:none}
+ #workshop h3{margin:0}.samples{margin:8px 0}.samples button{height:30px}
+ .fitRow{margin-bottom:5px;padding:7px 10px}
+ .travel{top:calc(4% + 201px);font-size:10px;gap:8px;padding:5px 8px}
+ .alerts{top:44%}.fine,.paid{font-size:13px}
+ .dining.pit{top:auto;bottom:16%;transform:none;right:4%;width:92%;padding:14px;gap:6px;max-height:38%}
+ .dining.pit h3{font-size:22px}.dining.pit .main,.dining.pit .second{font-size:14px;padding:8px;min-height:32px}
+ .dining.pit small,.dining.pit .eyebrow{display:none}
+}
+@media(max-height:570px) and (orientation:landscape){.travel{top:calc(4% + 99px);font-size:10px;padding:3px 8px}.limit{height:24px;width:24px;font-size:11px}.travel button{padding:4px 9px}.alerts{top:34%}#garage #workshop{gap:3px}#workshop h3{font-size:19px}#workshop .eyebrow{display:none}#workshop .main{font-size:14px;padding:6px}}

@@ -1,0 +1,10 @@
+<resources>
+  <color name="sky">#0C1E29</color>
+  <style name="Launch" parent="android:style/Theme.Material.NoActionBar">
+    <item name="android:windowBackground">@color/sky</item>
+    <item name="android:windowNoTitle">true</item>
+    <item name="android:windowFullscreen">true</item>
+    <item name="android:colorAccent">#FFB333</item>
+    <item name="android:navigationBarColor">@color/sky</item>
+  </style>
+</resources>

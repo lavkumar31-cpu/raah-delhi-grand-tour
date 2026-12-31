@@ -1,0 +1,8 @@
+* text=auto eol=lf
+*.glb binary
+*.webp binary
+*.bin binary
+*.hdr binary
+*.png binary
+*.jpg binary
+work/roam/tour/geo/data/*.json -diff
